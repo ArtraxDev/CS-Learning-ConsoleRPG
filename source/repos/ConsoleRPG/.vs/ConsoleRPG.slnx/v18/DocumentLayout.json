@@ -1,0 +1,479 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\systems\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\systems\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\systems\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\systems\\menumanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\core\\general\\gamestates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\core\\general\\gamestates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\items\\swords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\items\\swords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\systems\\combatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\systems\\combatmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\core\\interfaces\\ilocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\core\\interfaces\\ilocation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\locations\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\locations\\sky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\locations\\ocean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\locations\\ocean.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\locations\\forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\locations\\forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\locations\\cave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\locations\\cave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\items\\envirogear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\items\\envirogear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\sky\\vulture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\sky\\vulture.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\sky\\flyingmanta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\sky\\flyingmanta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\sky\\skyjelly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\sky\\skyjelly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\forest\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\forest\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\ocean\\shark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\ocean\\shark.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\ocean\\seasnake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\ocean\\seasnake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\ocean\\jellyfish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\ocean\\jellyfish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\cave\\troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\cave\\troll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\cave\\bat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\cave\\bat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\cave\\cavegoblin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\cave\\cavegoblin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\core\\baseclasses\\loottable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\core\\baseclasses\\loottable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\entities\\enemies\\forest\\wolf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\entities\\enemies\\forest\\wolf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\consolerpg.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\consolerpg.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\core\\baseclasses\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\core\\baseclasses\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|c:\\users\\ieben\\source\\repos\\consolerpg\\consolerpg\\core\\general\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEC66284-09CA-B3E2-9CF5-238B2411018F}|ConsoleRPG\\ConsoleRPG.csproj|solutionrelative:consolerpg\\core\\general\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Troll.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\Troll.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Cave\\Troll.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\Troll.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Cave\\Troll.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:58:57.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Swords.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Items\\Swords.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Items\\Swords.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Items\\Swords.cs",
+              "RelativeToolTip": "ConsoleRPG\\Items\\Swords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:17:53.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CaveGoblin.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\CaveGoblin.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Cave\\CaveGoblin.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\CaveGoblin.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Cave\\CaveGoblin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:00:08.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cave.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Cave.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Locations\\Cave.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Cave.cs",
+              "RelativeToolTip": "ConsoleRPG\\Locations\\Cave.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:05:29.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Bat.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\Bat.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Cave\\Bat.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Cave\\Bat.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Cave\\Bat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:57:57.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameStates.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\General\\GameStates.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Core\\General\\GameStates.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\General\\GameStates.cs",
+              "RelativeToolTip": "ConsoleRPG\\Core\\General\\GameStates.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T18:58:25.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Forest.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Forest.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Locations\\Forest.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Forest.cs",
+              "RelativeToolTip": "ConsoleRPG\\Locations\\Forest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:56:48.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILocation.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\Interfaces\\ILocation.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Core\\Interfaces\\ILocation.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\Interfaces\\ILocation.cs",
+              "RelativeToolTip": "ConsoleRPG\\Core\\Interfaces\\ILocation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:09:40.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Sky.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Sky.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Locations\\Sky.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Sky.cs",
+              "RelativeToolTip": "ConsoleRPG\\Locations\\Sky.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:33:14.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Player.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Player.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Player.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Player.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwFAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T15:53:05.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShopManager.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\ShopManager.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Systems\\ShopManager.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\ShopManager.cs",
+              "RelativeToolTip": "ConsoleRPG\\Systems\\ShopManager.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwFoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:01:37.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuManager.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\MenuManager.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Systems\\MenuManager.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\MenuManager.cs",
+              "RelativeToolTip": "ConsoleRPG\\Systems\\MenuManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T10:48:29.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CombatManager.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\CombatManager.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Systems\\CombatManager.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Systems\\CombatManager.cs",
+              "RelativeToolTip": "ConsoleRPG\\Systems\\CombatManager.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T18:26:18.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ocean.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Ocean.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Locations\\Ocean.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Locations\\Ocean.cs",
+              "RelativeToolTip": "ConsoleRPG\\Locations\\Ocean.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:17:38.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Shark.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\Shark.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Ocean\\Shark.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\Shark.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Ocean\\Shark.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:20:14.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SeaSnake.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\SeaSnake.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Ocean\\SeaSnake.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\SeaSnake.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Ocean\\SeaSnake.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:22:39.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Spider.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Forest\\Spider.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Forest\\Spider.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Forest\\Spider.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Forest\\Spider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:22:37.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "JellyFish.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\JellyFish.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Ocean\\JellyFish.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Ocean\\JellyFish.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Ocean\\JellyFish.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:26:36.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FlyingManta.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\FlyingManta.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Sky\\FlyingManta.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\FlyingManta.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Sky\\FlyingManta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:45:50.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EnviroGear.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Items\\EnviroGear.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Items\\EnviroGear.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Items\\EnviroGear.cs",
+              "RelativeToolTip": "ConsoleRPG\\Items\\EnviroGear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T18:01:33.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SkyJelly.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\SkyJelly.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Sky\\SkyJelly.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\SkyJelly.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Sky\\SkyJelly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:48:21.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Vulture.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\Vulture.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Sky\\Vulture.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Sky\\Vulture.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Sky\\Vulture.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T17:50:33.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Wolf.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Forest\\Wolf.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Entities\\Enemies\\Forest\\Wolf.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Entities\\Enemies\\Forest\\Wolf.cs",
+              "RelativeToolTip": "ConsoleRPG\\Entities\\Enemies\\Forest\\Wolf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T16:58:37.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ConsoleRPG",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\ConsoleRPG.csproj",
+              "RelativeDocumentMoniker": "ConsoleRPG\\ConsoleRPG.csproj",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\ConsoleRPG.csproj",
+              "RelativeToolTip": "ConsoleRPG\\ConsoleRPG.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-12T15:55:44.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Data.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\BaseClasses\\Data.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Core\\BaseClasses\\Data.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\BaseClasses\\Data.cs",
+              "RelativeToolTip": "ConsoleRPG\\Core\\BaseClasses\\Data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T14:03:11.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\General\\Helper.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Core\\General\\Helper.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\General\\Helper.cs",
+              "RelativeToolTip": "ConsoleRPG\\Core\\General\\Helper.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T20:11:11.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LootTable.cs",
+              "DocumentMoniker": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\BaseClasses\\LootTable.cs",
+              "RelativeDocumentMoniker": "ConsoleRPG\\Core\\BaseClasses\\LootTable.cs",
+              "ToolTip": "C:\\Users\\Ieben\\source\\repos\\ConsoleRPG\\ConsoleRPG\\Core\\BaseClasses\\LootTable.cs",
+              "RelativeToolTip": "ConsoleRPG\\Core\\BaseClasses\\LootTable.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:24:24.168Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
